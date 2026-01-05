@@ -1,15 +1,9 @@
 {
     "version": 2,
-    "builds": [
-        {
-            "src": "proxy-server.js",
-            "use": "@vercel/node"
-        }
-    ],
     "rewrites": [
         {
-            "source": "/(.*)",
-            "destination": "/proxy-server.js"
+            "source": "/api/(.*)",
+            "destination": "/api/index.js"
         }
     ]
 }
