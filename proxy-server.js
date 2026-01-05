@@ -106,7 +106,6 @@ app.get('/', (req, res) => {
 });
 
 // Port d'écoute
-// Port d'écoute
 const PORT = process.env.PORT || 3000;
 
 // Export app for Vercel
