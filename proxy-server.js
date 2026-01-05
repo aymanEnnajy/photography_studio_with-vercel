@@ -3,6 +3,7 @@ const cors = require('cors');
 const axios = require('axios');
 
 const app = express();
+const path = require('path');
 
 // Activer CORS pour votre site
 app.use(cors({
@@ -13,6 +14,9 @@ app.use(cors({
 
 // Middleware pour parser le JSON
 app.use(express.json());
+
+// Servir les fichiers statiques du dossier public
+app.use(express.static(path.join(__dirname, 'public')));
 
 // Route proxy vers n8n
 app.post('/api/search-maps', async (req, res) => {
